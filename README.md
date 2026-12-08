@@ -1,16 +1,44 @@
-## Hi there 👋
 
-<!--
-**jeanchristophedibi/jeanchristophedibi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Jean Christophe Dibi
 
-Here are some ideas to get you started:
+**Data Engineer · Data & AI · Software Engineering**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Building the systems behind data.*
+
+Based in Abidjan, Côte d'Ivoire.
+
+---
+
+### About me
+
+I'm a Data Engineer focused on building reliable data infrastructures, scalable data pipelines and innovative digital solutions.
+
+I combine data engineering, software development and artificial intelligence to turn complex problems into meaningful solutions.
+
+### Areas of expertise
+
+- Data Engineering & Architecture
+- ETL / ELT Pipelines
+- Business Intelligence & Analytics
+- Software Engineering
+- Artificial Intelligence
+- Digital Innovation
+
+### Technology stack
+
+**Languages** — Python, SQL, TypeScript, JavaScript
+
+**Data** — PostgreSQL, ClickHouse, dbt, Dagster
+
+**Development** — Next.js, NestJS, Laravel
+
+**Infrastructure** — Docker, MinIO, Redis, Linux
+
+### Connect with me
+
+- [Official portfolio](https://christophe.dibi.my/)
+- [LinkedIn](https://www.linkedin.com/in/jeanchristophedibi/)
+
+---
+
+*Systems should look as good as they work.*
